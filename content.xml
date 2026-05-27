@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260527220334P6H650</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260527220334CO5GM8</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>FESTIVAL DIGITAL DE ARTISTAS ANDALUCES</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Yolanda Ros Lorenzo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje dirigida a alumnado de 3º de Educación Primaria para el área de Educación Artística (Música)</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779901894658</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1779895133962-f79id7k06</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. INICIO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. INICIO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895133962-f79id7k06</odePageId>
+      <odeBlockId>block-1779895360848-gh257eysa</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895133962-f79id7k06</odePageId>
+          <odeBlockId>block-1779895360848-gh257eysa</odeBlockId>
+          <odeIdeviceId>idevice-1779895360844-ll5e8w8z8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🎵 <strong>FESTIVAL DIGITAL DE ARTISTAS ANDALUCES</strong><br />3º de Educación Primaria – Educación Artística (Música)</p>
+<p><br />Bienvenidos a nuestro proyecto “Festival digital de artistas andaluces”.</p>
+<p>Durante este proyecto vamos a conocer diferentes artistas relacionados con la música y la cultura de Andalucía. Trabajaremos en equipo para investigar, buscar información, escuchar canciones y crear una presentación digital utilizando herramientas tecnológicas (Canva, Padlet y Youtube).</p>
+<p>Cada grupo elegirá un artista andaluz y creará una presentación digital en Canva . Además, realizaremos pequeñas actuaciones musicales y aprenderemos a utilizar las tecnologías digitales de forma responsable, segura y respetuosa.</p>
+<p><img src="{{context_path}}/content/resources/YYY.png" width="499" height="291" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779895360844-ll5e8w8z8","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>🎵 <strong>FESTIVAL DIGITAL DE ARTISTAS ANDALUCES</strong><br />3º de Educación Primaria – Educación Artística (Música)</p>\n<p><br />Bienvenidos a nuestro proyecto “Festival digital de artistas andaluces”.</p>\n<p>Durante este proyecto vamos a conocer diferentes artistas relacionados con la música y la cultura de Andalucía. Trabajaremos en equipo para investigar, buscar información, escuchar canciones y crear una presentación digital utilizando herramientas tecnológicas (Canva, Padlet y Youtube).</p>\n<p>Cada grupo elegirá un artista andaluz y creará una presentación digital en Canva . Además, realizaremos pequeñas actuaciones musicales y aprenderemos a utilizar las tecnologías digitales de forma responsable, segura y respetuosa.</p>\n<p><img src=\"{{context_path}}/content/resources/YYY.png\" width=\"499\" height=\"291\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895163569-ay9gmdymj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. NUESTRO PROYECTO</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. NUESTRO PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895163569-ay9gmdymj</odePageId>
+      <odeBlockId>block-1779895664658-03sz5fiep</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895163569-ay9gmdymj</odePageId>
+          <odeBlockId>block-1779895664658-03sz5fiep</odeBlockId>
+          <odeIdeviceId>idevice-1779895664654-1n4vuzjhb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🎵 <strong>NUESTRO PROYECTO</strong></p>
+<p><strong>¿Qué vamos a aprender?</strong></p>
+<p>En este proyecto vamos a convertirnos en investigadores y artistas digitales para conocer mejor la música y la cultura de Andalucía.</p>
+<p>Trabajaremos en pequeños grupos para descubrir artistas andaluces importantes, escuchar sus canciones o conocer sus obras y aprender curiosidades sobre ellos.</p>
+<p>Después, cada grupo elaborará una presentación digital utilizando herramientas tecnológicas y preparará una pequeña actuación musical o corporal para compartirla con el resto de la clase en nuestro “Festival digital de artistas andaluces”.</p>
+<p>🌟<strong> Producto final</strong><br />Realizaremos un gran “Festival digital de artistas andaluces” donde cada grupo presentará su trabajo al resto de la clase mediante:</p>
+<ul>
+<li>una presentación digital,</li>
+<li>imágenes y música,</li>
+<li>y una pequeña actuación musical o corporal.</li>
+</ul>
+<p><img src="{{context_path}}/content/resources/NNN.png" width="257" height="314" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779895664654-1n4vuzjhb","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>🎵 <strong>NUESTRO PROYECTO</strong></p>\n<p><strong>¿Qué vamos a aprender?</strong></p>\n<p>En este proyecto vamos a convertirnos en investigadores y artistas digitales para conocer mejor la música y la cultura de Andalucía.</p>\n<p>Trabajaremos en pequeños grupos para descubrir artistas andaluces importantes, escuchar sus canciones o conocer sus obras y aprender curiosidades sobre ellos.</p>\n<p>Después, cada grupo elaborará una presentación digital utilizando herramientas tecnológicas y preparará una pequeña actuación musical o corporal para compartirla con el resto de la clase en nuestro “Festival digital de artistas andaluces”.</p>\n<p>🌟<strong> Producto final</strong><br />Realizaremos un gran “Festival digital de artistas andaluces” donde cada grupo presentará su trabajo al resto de la clase mediante:</p>\n<ul>\n<li>una presentación digital,</li>\n<li>imágenes y música,</li>\n<li>y una pequeña actuación musical o corporal.</li>\n</ul>\n<p><img src=\"{{context_path}}/content/resources/NNN.png\" width=\"257\" height=\"314\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895224770-3d8hsl1um</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. SEGURIDAD DIGITAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. SEGURIDAD DIGITAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895224770-3d8hsl1um</odePageId>
+      <odeBlockId>block-1779896088458-uyz8yi64e</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895224770-3d8hsl1um</odePageId>
+          <odeBlockId>block-1779896088458-uyz8yi64e</odeBlockId>
+          <odeIdeviceId>idevice-1779896088455-vlimi42i2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🔒 <strong>SEGURIDAD DIGITAL</strong><br />En este proyecto aprenderemos a utilizar las tecnologías digitales de forma responsable, segura y respetuosa.</p>
+<p>Cuando trabajamos en internet o utilizamos herramientas digitales debemos seguir algunas normas importantes para proteger nuestra información y respetar a los demás.</p>
+<ul style="list-style-type: square;">
+<li><strong>NORMAS IMPORTANTES</strong></li>
+</ul>
+<p>👤<strong> Protegemos nuestros datos personales</strong><br />- No compartimos contraseñas.<br />- No escribimos direcciones, teléfonos o información personal.<br />- Utilizamos solo las plataformas indicadas por la maestra.</p>
+<p>💻 <strong>Usamos internet de forma segura</strong><br />- Visitamos únicamente páginas web seguras y adecuadas.<br />- Pedimos ayuda si aparece algo extraño en la pantalla.<br />- Respetamos las normas de uso de tablets y ordenadores.</p>
+<p>🎵<strong> Respetamos el trabajo de otras personas</strong><br />- Utilizamos imágenes, vídeos y músicas permitidas para uso educativo.<br />- Indicamos la autoría de los recursos utilizados.<br />- No copiamos el trabajo de otros compañeros.</p>
+<p>🤝 <strong>Nos comunicamos con respeto</strong><br />- Tratamos bien a los compañeros.<br />- Respetamos las opiniones de los demás.<br />- Utilizamos un lenguaje adecuado y educado.</p>
+<p>🛡️ <strong>HERRAMIENTAS SEGURAS QUE UTILIZAREMOS</strong><br />- Canva<br />- Padlet<br />- YouTube</p>
+<p><img src="{{context_path}}/content/resources/2.3.pdf" alt="" width="NaN" height="NaN" /><img src="{{context_path}}/content/resources/KKK.png" width="239" height="598" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779896088455-vlimi42i2","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>🔒 <strong>SEGURIDAD DIGITAL</strong><br />En este proyecto aprenderemos a utilizar las tecnologías digitales de forma responsable, segura y respetuosa.</p>\n<p>Cuando trabajamos en internet o utilizamos herramientas digitales debemos seguir algunas normas importantes para proteger nuestra información y respetar a los demás.</p>\n<ul style=\"list-style-type: square;\">\n<li><strong>NORMAS IMPORTANTES</strong></li>\n</ul>\n<p>👤<strong> Protegemos nuestros datos personales</strong><br />- No compartimos contraseñas.<br />- No escribimos direcciones, teléfonos o información personal.<br />- Utilizamos solo las plataformas indicadas por la maestra.</p>\n<p>💻 <strong>Usamos internet de forma segura</strong><br />- Visitamos únicamente páginas web seguras y adecuadas.<br />- Pedimos ayuda si aparece algo extraño en la pantalla.<br />- Respetamos las normas de uso de tablets y ordenadores.</p>\n<p>🎵<strong> Respetamos el trabajo de otras personas</strong><br />- Utilizamos imágenes, vídeos y músicas permitidas para uso educativo.<br />- Indicamos la autoría de los recursos utilizados.<br />- No copiamos el trabajo de otros compañeros.</p>\n<p>🤝 <strong>Nos comunicamos con respeto</strong><br />- Tratamos bien a los compañeros.<br />- Respetamos las opiniones de los demás.<br />- Utilizamos un lenguaje adecuado y educado.</p>\n<p>🛡️ <strong>HERRAMIENTAS SEGURAS QUE UTILIZAREMOS</strong><br />- Canva<br />- Padlet<br />- YouTube</p>\n<p><img src=\"{{context_path}}/content/resources/2.3.pdf\" alt=\"\" width=\"NaN\" height=\"NaN\" /><img src=\"{{context_path}}/content/resources/KKK.png\" width=\"239\" height=\"598\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895242994-lwirn3gul</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. RECURSOS PARA EL ALUMNADO</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. RECURSOS PARA EL ALUMNADO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895242994-lwirn3gul</odePageId>
+      <odeBlockId>block-1779896698417-oo37yi4ak</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895242994-lwirn3gul</odePageId>
+          <odeBlockId>block-1779896698417-oo37yi4ak</odeBlockId>
+          <odeIdeviceId>idevice-1779896698415-3fc6qdn31</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>📚 <strong>RECURSOS PARA EL ALUMNADO</strong><br />En este apartado encontrarás diferentes recursos digitales que te ayudarán a realizar el proyecto “Festival digital de artistas andaluces”.</p>
+<p>🎵<strong> ¿Qué recursos utilizaremos?</strong><br />🎬 <strong>Vídeos y canciones</strong><br />Escucharemos canciones y veremos vídeos de artistas andaluces para conocer mejor su música y su cultura.</p>
+<p>Herramienta:</p>
+<p><a href="https://www.youtube.com/?app=desktop&amp;hl=es" title="">YouTube</a><br /> <br />🖼️ <strong>Banco de imágenes</strong><br />Utilizaremos imágenes libres y seguras para incluirlas en nuestras presentaciones digitales.</p>
+<p>Herramienta:</p>
+<p><a href="https://pixabay.com/es/" title="">Pixabay</a><br /> <br />📝<strong> Recursos colaborativos</strong><br />Compartiremos información, enlaces y materiales útiles para el proyecto.</p>
+<p>Herramienta:</p>
+<p>Padlet<br />👉<a href="https://padlet.com/yroslor029/recursos-para-nuestro-festival-digital-de-artistas-andaluces-ddrwv9ihfn13rdl1" title=""> Acceder al  Padlet.</a></p>
+<p>🎨 <strong>Creación de presentaciones</strong><br />Diseñaremos nuestro trabajo final utilizando herramientas digitales sencillas y creativas.</p>
+<p>Herramienta:</p>
+<p><a href="https://www.canva.com" title="">Canva</a><br /> Aquí podrás consultar vídeos, imágenes, canciones, tutoriales y páginas web seguras para aprender más sobre los artistas andaluces y crear tu presentación digital.</p>
+<p><img src="{{context_path}}/content/resources/cc.png" width="231" height="166" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779896698415-3fc6qdn31","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>📚 <strong>RECURSOS PARA EL ALUMNADO</strong><br />En este apartado encontrarás diferentes recursos digitales que te ayudarán a realizar el proyecto “Festival digital de artistas andaluces”.</p>\n<p>🎵<strong> ¿Qué recursos utilizaremos?</strong><br />🎬 <strong>Vídeos y canciones</strong><br />Escucharemos canciones y veremos vídeos de artistas andaluces para conocer mejor su música y su cultura.</p>\n<p>Herramienta:</p>\n<p><a href=\"https://www.youtube.com/?app=desktop&amp;hl=es\" title=\"\">YouTube</a><br /> <br />🖼️ <strong>Banco de imágenes</strong><br />Utilizaremos imágenes libres y seguras para incluirlas en nuestras presentaciones digitales.</p>\n<p>Herramienta:</p>\n<p><a href=\"https://pixabay.com/es/\" title=\"\">Pixabay</a><br /> <br />📝<strong> Recursos colaborativos</strong><br />Compartiremos información, enlaces y materiales útiles para el proyecto.</p>\n<p>Herramienta:</p>\n<p>Padlet<br />👉<a href=\"https://padlet.com/yroslor029/recursos-para-nuestro-festival-digital-de-artistas-andaluces-ddrwv9ihfn13rdl1\" title=\"\"> Acceder al  Padlet.</a></p>\n<p>🎨 <strong>Creación de presentaciones</strong><br />Diseñaremos nuestro trabajo final utilizando herramientas digitales sencillas y creativas.</p>\n<p>Herramienta:</p>\n<p><a href=\"https://www.canva.com\" title=\"\">Canva</a><br /> Aquí podrás consultar vídeos, imágenes, canciones, tutoriales y páginas web seguras para aprender más sobre los artistas andaluces y crear tu presentación digital.</p>\n<p><img src=\"{{context_path}}/content/resources/cc.png\" width=\"231\" height=\"166\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895259802-abjd666vy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. RECURSOS DOCENTES</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. RECURSOS DOCENTES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895259802-abjd666vy</odePageId>
+      <odeBlockId>block-1779897638841-fmm0napm6</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895259802-abjd666vy</odePageId>
+          <odeBlockId>block-1779897638841-fmm0napm6</odeBlockId>
+          <odeIdeviceId>idevice-1779897638839-6zopbr3q3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>👩‍🏫 <strong>RECURSOS DOCENTES</strong><br />En este apartado se incluyen diferentes recursos y herramientas digitales que servirán de apoyo para la planificación, organización y desarrollo del proyecto “Festival digital de artistas andaluces”.</p>
+<p>Estos recursos facilitarán la preparación de actividades, la búsqueda de información, la evaluación y la creación de contenidos digitales adaptados al alumnado de 3º de Primaria.</p>
+<p>-<a href="https://www.symbaloo.com/home/mix/13eOhRQJ29" title=""> Acceder a Symbaloo</a></p>
+<p><img src="{{context_path}}/content/resources/rrrrrr.png" width="205" height="182" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779897638839-6zopbr3q3","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>👩‍🏫 <strong>RECURSOS DOCENTES</strong><br />En este apartado se incluyen diferentes recursos y herramientas digitales que servirán de apoyo para la planificación, organización y desarrollo del proyecto “Festival digital de artistas andaluces”.</p>\n<p>Estos recursos facilitarán la preparación de actividades, la búsqueda de información, la evaluación y la creación de contenidos digitales adaptados al alumnado de 3º de Primaria.</p>\n<p>-<a href=\"https://www.symbaloo.com/home/mix/13eOhRQJ29\" title=\"\"> Acceder a Symbaloo</a></p>\n<p><img src=\"{{context_path}}/content/resources/rrrrrr.png\" width=\"205\" height=\"182\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895278322-xknt8cb0a</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. ORGANIZACIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. ORGANIZACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895278322-xknt8cb0a</odePageId>
+      <odeBlockId>block-1779898324366-3ximdavzz</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895278322-xknt8cb0a</odePageId>
+          <odeBlockId>block-1779898324366-3ximdavzz</odeBlockId>
+          <odeIdeviceId>idevice-1779898324355-c6xzooypt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>📅 <strong>ORGANIZACIÓN DEL PROYECTO</strong><br />El proyecto “Festival digital de artistas andaluces” se realizará a lo largo de varias sesiones en las que el alumnado trabajará de forma cooperativa utilizando herramientas digitales sencillas y adaptadas a su edad.</p>
+<p>La organización será flexible para facilitar la participación de todo el alumnado y adaptarse a las necesidades del grupo.</p>
+<p><a href="https://canva.link/mx98km37eoj9xqx" title="">Ver línea temporal</a>.</p>
+<p><strong>Agrupamientos</strong><br />- Trabajo individual <br />- Trabajo por parejas <br />- Pequeños grupos</p>
+<p> <br /><strong>Herramientas digitales</strong> <br />- Canva <br />- Padlet <br />- eXeLearning</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779898324355-c6xzooypt","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>📅 <strong>ORGANIZACIÓN DEL PROYECTO</strong><br />El proyecto “Festival digital de artistas andaluces” se realizará a lo largo de varias sesiones en las que el alumnado trabajará de forma cooperativa utilizando herramientas digitales sencillas y adaptadas a su edad.</p>\n<p>La organización será flexible para facilitar la participación de todo el alumnado y adaptarse a las necesidades del grupo.</p>\n<p><a href=\"https://canva.link/mx98km37eoj9xqx\" title=\"\">Ver línea temporal</a>.</p>\n<p><strong>Agrupamientos</strong><br />- Trabajo individual <br />- Trabajo por parejas <br />- Pequeños grupos</p>\n<p> <br /><strong>Herramientas digitales</strong> <br />- Canva <br />- Padlet <br />- eXeLearning</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895291354-ik0pztqil</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. ACTIVIDADES Y TAREAS</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. ACTIVIDADES Y TAREAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895291354-ik0pztqil</odePageId>
+      <odeBlockId>block-1779898596302-gvoqh43dn</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895291354-ik0pztqil</odePageId>
+          <odeBlockId>block-1779898596302-gvoqh43dn</odeBlockId>
+          <odeIdeviceId>idevice-1779898596295-fc0ireil5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>📝 <strong>ACTIVIDADES Y TAREAS</strong><br />A lo largo del proyecto realizaremos diferentes actividades para conocer artistas andaluces, trabajar en equipo y utilizar herramientas digitales de forma creativa y responsable.</p>
+<p>Las tareas estarán organizadas por sesiones para facilitar el aprendizaje y la participación de todo el alumnado.</p>
+<p><img src="{{context_path}}/content/resources/actividades.png" width="807" height="498" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779898596295-fc0ireil5","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>📝 <strong>ACTIVIDADES Y TAREAS</strong><br />A lo largo del proyecto realizaremos diferentes actividades para conocer artistas andaluces, trabajar en equipo y utilizar herramientas digitales de forma creativa y responsable.</p>\n<p>Las tareas estarán organizadas por sesiones para facilitar el aprendizaje y la participación de todo el alumnado.</p>\n<p><img src=\"{{context_path}}/content/resources/actividades.png\" width=\"807\" height=\"498\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895301673-a69b6kehu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. EVALUACIÓN</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895301673-a69b6kehu</odePageId>
+      <odeBlockId>block-1779899330558-v99lfw4d9</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895301673-a69b6kehu</odePageId>
+          <odeBlockId>block-1779899330558-v99lfw4d9</odeBlockId>
+          <odeIdeviceId>idevice-1779899330556-4hoviq02v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>📊 <strong>EVALUACIÓN</strong><br />Durante el proyecto “Festival digital de artistas andaluces” utilizaremos diferentes instrumentos de evaluación para conocer cómo aprende el alumnado, ayudarle a mejorar y valorar su participación en las actividades.</p>
+<p>La evaluación será continua y tendrá en cuenta:</p>
+<ul>
+<li>el trabajo en grupo;</li>
+<li>la participación;</li>
+<li>la creatividad;</li>
+<li>el uso responsable de las herramientas digitales;</li>
+<li>y la exposición final del proyecto.</li>
+</ul>
+<p><strong>¿QUÉ VAMOS A EVALUAR?</strong><br />✅ La participación en las actividades.<br />✅ El trabajo cooperativo.<br />✅ La búsqueda de información.<br />✅ El uso adecuado de herramientas digitales.<br />✅ La creatividad en la presentación.<br />✅ La exposición oral y musical.<br />✅ El respeto hacia los compañeros y materiales.</p>
+<p><strong>INSTRUMENTOS DE EVALUACIÓN</strong><br />📋 <strong>RÚBRICA</strong><br />La rúbrica servirá para evaluar:</p>
+<p>- la presentación digital;<br />- el trabajo en equipo;<br />- la creatividad;<br />- la exposición oral.<br /><strong>Se valorará:</strong><br />- si la información es correcta;<br />- si participan todos los miembros;<br />- si utilizan bien Canva;<br />- si explican el trabajo con claridad.<br />👉 <a href="https://canva.link/lsb6d511zbmds88" title="">Rúbrica.</a></p>
+<p> <br />🎯 <strong>DIANA DE AUTOEVALUACIÓN</strong><br />La diana permitirá que el alumnado reflexione sobre:</p>
+<p>- su participación;<br />- el esfuerzo realizado;<br />- el trabajo en grupo;<br />- lo que ha aprendido.<br />Cada alumno coloreará su propia diana al finalizar el proyecto.</p>
+<p>👉 <a href="https://canva.link/juyb4w475ai4kx3" title="">Diana de evaluación.</a></p>
+<p> <br />✅ <strong>LISTA DE COTEJO</strong><br />La lista de cotejo se utilizará durante las sesiones para observar:</p>
+<p>- participación;<br />- respeto de normas;<br />- uso responsable de dispositivos;<br />- colaboración en grupo.<br />👉 <a href="https://canva.link/ywzrfpwxc2zl0ug" title="">Lista de cotejo.</a></p>
+<p> <br />🌟<strong> ¿PARA QUÉ SERVIRÁ LA EVALUACIÓN?</strong><br />La evaluación nos ayudará a:</p>
+<p>- conocer cómo aprende el alumnado;<br />- detectar dificultades;<br />- mejorar las actividades;<br />- ofrecer ayuda cuando sea necesaria;<br />- y fomentar la reflexión sobre el propio aprendizaje.<br /> <br />💻 <strong>EVALUACIÓN Y TECNOLOGÍA</strong><br />Las herramientas digitales permitirán:</p>
+<p>- recoger información de forma sencilla;<br />- organizar los resultados;<br />- observar el progreso del alumnado;<br />- y ofrecer retroalimentación rápida y visual.<br /> <br />✅ <strong>DURANTE EL PROYECTO</strong><br />El alumnado:</p>
+<p>- recibirá ayuda y orientación;<br />- conocerá qué debe mejorar;<br />- participará en su propia evaluación;<br />- aprenderá a utilizar las tecnologías digitales de forma responsable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779899330556-4hoviq02v","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>📊 <strong>EVALUACIÓN</strong><br />Durante el proyecto “Festival digital de artistas andaluces” utilizaremos diferentes instrumentos de evaluación para conocer cómo aprende el alumnado, ayudarle a mejorar y valorar su participación en las actividades.</p>\n<p>La evaluación será continua y tendrá en cuenta:</p>\n<ul>\n<li>el trabajo en grupo;</li>\n<li>la participación;</li>\n<li>la creatividad;</li>\n<li>el uso responsable de las herramientas digitales;</li>\n<li>y la exposición final del proyecto.</li>\n</ul>\n<p><strong>¿QUÉ VAMOS A EVALUAR?</strong><br />✅ La participación en las actividades.<br />✅ El trabajo cooperativo.<br />✅ La búsqueda de información.<br />✅ El uso adecuado de herramientas digitales.<br />✅ La creatividad en la presentación.<br />✅ La exposición oral y musical.<br />✅ El respeto hacia los compañeros y materiales.</p>\n<p><strong>INSTRUMENTOS DE EVALUACIÓN</strong><br />📋 <strong>RÚBRICA</strong><br />La rúbrica servirá para evaluar:</p>\n<p>- la presentación digital;<br />- el trabajo en equipo;<br />- la creatividad;<br />- la exposición oral.<br /><strong>Se valorará:</strong><br />- si la información es correcta;<br />- si participan todos los miembros;<br />- si utilizan bien Canva;<br />- si explican el trabajo con claridad.<br />👉 <a href=\"https://canva.link/lsb6d511zbmds88\" title=\"\">Rúbrica.</a></p>\n<p> <br />🎯 <strong>DIANA DE AUTOEVALUACIÓN</strong><br />La diana permitirá que el alumnado reflexione sobre:</p>\n<p>- su participación;<br />- el esfuerzo realizado;<br />- el trabajo en grupo;<br />- lo que ha aprendido.<br />Cada alumno coloreará su propia diana al finalizar el proyecto.</p>\n<p>👉 <a href=\"https://canva.link/juyb4w475ai4kx3\" title=\"\">Diana de evaluación.</a></p>\n<p> <br />✅ <strong>LISTA DE COTEJO</strong><br />La lista de cotejo se utilizará durante las sesiones para observar:</p>\n<p>- participación;<br />- respeto de normas;<br />- uso responsable de dispositivos;<br />- colaboración en grupo.<br />👉 <a href=\"https://canva.link/ywzrfpwxc2zl0ug\" title=\"\">Lista de cotejo.</a></p>\n<p> <br />🌟<strong> ¿PARA QUÉ SERVIRÁ LA EVALUACIÓN?</strong><br />La evaluación nos ayudará a:</p>\n<p>- conocer cómo aprende el alumnado;<br />- detectar dificultades;<br />- mejorar las actividades;<br />- ofrecer ayuda cuando sea necesaria;<br />- y fomentar la reflexión sobre el propio aprendizaje.<br /> <br />💻 <strong>EVALUACIÓN Y TECNOLOGÍA</strong><br />Las herramientas digitales permitirán:</p>\n<p>- recoger información de forma sencilla;<br />- organizar los resultados;<br />- observar el progreso del alumnado;<br />- y ofrecer retroalimentación rápida y visual.<br /> <br />✅ <strong>DURANTE EL PROYECTO</strong><br />El alumnado:</p>\n<p>- recibirá ayuda y orientación;<br />- conocerá qué debe mejorar;<br />- participará en su propia evaluación;<br />- aprenderá a utilizar las tecnologías digitales de forma responsable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895315963-ii6ezlha5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895315963-ii6ezlha5</odePageId>
+      <odeBlockId>block-1779900421919-k6p5em6mq</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895315963-ii6ezlha5</odePageId>
+          <odeBlockId>block-1779900421919-k6p5em6mq</odeBlockId>
+          <odeIdeviceId>idevice-1779900421918-mfqj5vvis</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>📘 <strong>GUÍA DIDÁCTICA</strong><br />🎵<strong> Situación de Aprendizaje </strong><strong>“Festival digital de artistas andaluces”</strong><br />Etapa: Educación Primaria</p>
+<p>Curso: 3º de Primaria</p>
+<p>Área: Educación Artística (Música)</p>
+<p> <br />🌟 <strong>DESCRIPCIÓN DEL PROYECTO</strong><br />Esta Situación de Aprendizaje tiene como finalidad acercar al alumnado a la cultura y música andaluza mediante el conocimiento de diferentes artistas representativos de Andalucía.</p>
+<p>A través del trabajo cooperativo y el uso de herramientas digitales, el alumnado investigará sobre artistas andaluces, elaborará una presentación digital y participará en un festival final donde compartirá sus producciones con el resto de la clase.</p>
+<p>El proyecto fomenta el desarrollo de la competencia digital, el trabajo en equipo, la creatividad y el uso responsable y seguro de las tecnologías digitales.</p>
+<p> <br />🎯 <strong>OBJETIVOS</strong><br />✅ Conocer artistas andaluces y manifestaciones culturales de Andalucía.<br />✅ Utilizar herramientas digitales básicas de forma segura y responsable.<br />✅ Desarrollar la creatividad mediante producciones digitales.<br />✅ Trabajar de forma cooperativa respetando a los compañeros.<br />✅ Expresar ideas y emociones mediante la música y la exposición oral.</p>
+<p> <br />🛠 <strong>HERRAMIENTAS DIGITALES UTILIZADAS</strong><br />Canva<br />Padlet<br />YouTube</p>
+<p><br />📊<strong> EVALUACIÓN</strong><br />Para evaluar el proyecto se utilizarán diferentes instrumentos:</p>
+<p>- rúbrica;<br />- lista de cotejo;<br />- diana de autoevaluación.</p>
+<p>La evaluación será continua y permitirá valorar:</p>
+<p>- participación;<br />- creatividad;<br />- trabajo cooperativo;<br />- uso responsable de las tecnologías;<br />- exposición oral y musical.<br /> <br />🌍 <strong>ATENCIÓN A LA DIVERSIDAD</strong><br />Se utilizarán:</p>
+<p>- apoyos visuales;<br />- trabajo cooperativo;<br />- instrucciones claras y sencillas;<br />- recursos adaptados;<br />- herramientas digitales accesibles.<br />Las actividades podrán adaptarse según las necesidades del alumnado para favorecer la participación de todos.</p>
+<p> <br />💻 <strong>USO RESPONSABLE DE LA TECNOLOGÍA</strong><br />Durante el proyecto se fomentará:</p>
+<p>- el uso seguro de internet;<br />- la protección de datos personales;<br />- el respeto de los derechos de autor;<br />- la utilización adecuada de dispositivos digitales.<br /> <br />🧩 <strong>PRINCIPIOS DUA</strong><br />El proyecto tendrá en cuenta los principios del Diseño Universal para el Aprendizaje mediante:</p>
+<p>- diferentes formas de representación de la información;<br />- actividades variadas;<br />- recursos visuales y auditivos;<br />- participación activa del alumnado.<br /> <br />👩‍🏫 <strong>OBSERVACIONES METODOLÓGICAS</strong><br />El proyecto se desarrollará mediante metodologías activas y participativas:</p>
+<p>- aprendizaje cooperativo;<br />- aprendizaje basado en proyectos;<br />- uso guiado de herramientas digitales;<br />- actividades manipulativas y creativas.</p>
+<p><img src="{{context_path}}/content/resources/ññññññññ.png" width="289" height="290" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779900421918-mfqj5vvis","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>📘 <strong>GUÍA DIDÁCTICA</strong><br />🎵<strong> Situación de Aprendizaje </strong><strong>“Festival digital de artistas andaluces”</strong><br />Etapa: Educación Primaria</p>\n<p>Curso: 3º de Primaria</p>\n<p>Área: Educación Artística (Música)</p>\n<p> <br />🌟 <strong>DESCRIPCIÓN DEL PROYECTO</strong><br />Esta Situación de Aprendizaje tiene como finalidad acercar al alumnado a la cultura y música andaluza mediante el conocimiento de diferentes artistas representativos de Andalucía.</p>\n<p>A través del trabajo cooperativo y el uso de herramientas digitales, el alumnado investigará sobre artistas andaluces, elaborará una presentación digital y participará en un festival final donde compartirá sus producciones con el resto de la clase.</p>\n<p>El proyecto fomenta el desarrollo de la competencia digital, el trabajo en equipo, la creatividad y el uso responsable y seguro de las tecnologías digitales.</p>\n<p> <br />🎯 <strong>OBJETIVOS</strong><br />✅ Conocer artistas andaluces y manifestaciones culturales de Andalucía.<br />✅ Utilizar herramientas digitales básicas de forma segura y responsable.<br />✅ Desarrollar la creatividad mediante producciones digitales.<br />✅ Trabajar de forma cooperativa respetando a los compañeros.<br />✅ Expresar ideas y emociones mediante la música y la exposición oral.</p>\n<p> <br />🛠 <strong>HERRAMIENTAS DIGITALES UTILIZADAS</strong><br />Canva<br />Padlet<br />YouTube</p>\n<p><br />📊<strong> EVALUACIÓN</strong><br />Para evaluar el proyecto se utilizarán diferentes instrumentos:</p>\n<p>- rúbrica;<br />- lista de cotejo;<br />- diana de autoevaluación.</p>\n<p>La evaluación será continua y permitirá valorar:</p>\n<p>- participación;<br />- creatividad;<br />- trabajo cooperativo;<br />- uso responsable de las tecnologías;<br />- exposición oral y musical.<br /> <br />🌍 <strong>ATENCIÓN A LA DIVERSIDAD</strong><br />Se utilizarán:</p>\n<p>- apoyos visuales;<br />- trabajo cooperativo;<br />- instrucciones claras y sencillas;<br />- recursos adaptados;<br />- herramientas digitales accesibles.<br />Las actividades podrán adaptarse según las necesidades del alumnado para favorecer la participación de todos.</p>\n<p> <br />💻 <strong>USO RESPONSABLE DE LA TECNOLOGÍA</strong><br />Durante el proyecto se fomentará:</p>\n<p>- el uso seguro de internet;<br />- la protección de datos personales;<br />- el respeto de los derechos de autor;<br />- la utilización adecuada de dispositivos digitales.<br /> <br />🧩 <strong>PRINCIPIOS DUA</strong><br />El proyecto tendrá en cuenta los principios del Diseño Universal para el Aprendizaje mediante:</p>\n<p>- diferentes formas de representación de la información;<br />- actividades variadas;<br />- recursos visuales y auditivos;<br />- participación activa del alumnado.<br /> <br />👩‍🏫 <strong>OBSERVACIONES METODOLÓGICAS</strong><br />El proyecto se desarrollará mediante metodologías activas y participativas:</p>\n<p>- aprendizaje cooperativo;<br />- aprendizaje basado en proyectos;<br />- uso guiado de herramientas digitales;<br />- actividades manipulativas y creativas.</p>\n<p><img src=\"{{context_path}}/content/resources/ññññññññ.png\" width=\"289\" height=\"290\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779895326677-c9w5gokpd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>10. CRÉDITOS</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779895326677-c9w5gokpd</odePageId>
+      <odeBlockId>block-1779900932932-y0l1c42qq</odeBlockId>
+      <blockName>Text</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779895326677-c9w5gokpd</odePageId>
+          <odeBlockId>block-1779900932932-y0l1c42qq</odeBlockId>
+          <odeIdeviceId>idevice-1779900932928-8hjj1zsyf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>©️<strong> CRÉDITOS</strong><br /><strong>Autoría</strong><br />Autora: Yolanda Ros Lorenzo.</p>
+<p>Proyecto elaborado para el curso de Competencia Digital Docente B2 de la Junta de Andalucía.</p>
+<p><strong>Descripción</strong><br /></p>
+<p>Este recurso educativo digital ha sido creado mediante la herramienta eXeLearning con la finalidad de desarrollar una Situación de Aprendizaje basada en el conocimiento de artistas andaluces, el trabajo cooperativo y el uso responsable de las tecnologías digitales.</p>
+<p>El alumnado realizará investigaciones, creaciones digitales y exposiciones orales utilizando diferentes herramientas tecnológicas adaptadas a su nivel educativo.</p>
+<p><strong>Herramientas utilizadas</strong><br />- Canva<br />- Padlet<br />- Symbaloo<br />- eXeLearning</p>
+<p><strong>Licencia de uso</strong><br />Este material se comparte bajo licencia Creative Commons CC BY-NC-SA, permitiendo su uso y adaptación con fines no comerciales citando la autoría.</p>
+<p><strong>Descarga del proyecto editable</strong><br />Archivo editable realizado con eXeLearning 3.</p>
+<p><img src="{{context_path}}/content/resources/ooop.png" width="224" height="172" alt="" style="float: left;" /></p>
+<p> </p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p>⬇️ <strong>DESCARGA DEL ARCHIVO EDITABLE</strong><br /><br />👉 <a href="https://yroslor029-spec.github.io/FeStival-digital-artistas-de-Andaluc-a/html/1-inicio.html" title="">“Descargar proyecto editable”</a></p>
+<p> <br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779900932928-8hjj1zsyf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>©️<strong> CRÉDITOS</strong><br /><strong>Autoría</strong><br />Autora: Yolanda Ros Lorenzo.</p>\n<p>Proyecto elaborado para el curso de Competencia Digital Docente B2 de la Junta de Andalucía.</p>\n<p><strong>Descripción</strong><br /></p>\n<p>Este recurso educativo digital ha sido creado mediante la herramienta eXeLearning con la finalidad de desarrollar una Situación de Aprendizaje basada en el conocimiento de artistas andaluces, el trabajo cooperativo y el uso responsable de las tecnologías digitales.</p>\n<p>El alumnado realizará investigaciones, creaciones digitales y exposiciones orales utilizando diferentes herramientas tecnológicas adaptadas a su nivel educativo.</p>\n<p><strong>Herramientas utilizadas</strong><br />- Canva<br />- Padlet<br />- Symbaloo<br />- eXeLearning</p>\n<p><strong>Licencia de uso</strong><br />Este material se comparte bajo licencia Creative Commons CC BY-NC-SA, permitiendo su uso y adaptación con fines no comerciales citando la autoría.</p>\n<p><strong>Descarga del proyecto editable</strong><br />Archivo editable realizado con eXeLearning 3.</p>\n<p><img src=\"{{context_path}}/content/resources/ooop.png\" width=\"224\" height=\"172\" alt=\"\" style=\"float: left;\" /></p>\n<p> </p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p>⬇️ <strong>DESCARGA DEL ARCHIVO EDITABLE</strong><br /><br />👉 <a href=\"https://yroslor029-spec.github.io/FeStival-digital-artistas-de-Andaluc-a/html/1-inicio.html\" title=\"\">“Descargar proyecto editable”</a></p>\n<p> <br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
